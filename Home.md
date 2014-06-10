@@ -34,6 +34,8 @@ Defines the structure of where to insert code into
     }
   },
   param: {
+    param: '',
+    type: 'literal|variable', //variable is default
     obj: {
       key: '',
       value: ''
