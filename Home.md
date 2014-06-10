@@ -6,22 +6,16 @@ insert.into(<filename>, <matcher>, <insert>);
 ```
 
 `matcher` options:
-1. Match By Structure
-2. Match By Order of Occurrence
+
+Defines the structure of where to insert code into
+
 ```javascript
 {
   obj: '',
   func: '',
   nested: {
-    before: {
-      obj: '',
-      func: '',
-      ret: true
-    },
-    after: {
-      obj: '',
-      func: '',
-    }
+    obj: '',
+    func: '',
   }
 }
 ```
@@ -29,7 +23,16 @@ insert.into(<filename>, <matcher>, <insert>);
 `value` options:
 ```javascript
 {
-  code: '',
+  code: {
+    code: '',
+    before: {
+      obj: '',
+      func: '',
+      ret: true
+    },
+    after: {
+    }
+  },
   param: {
     obj: {
       key: '',
