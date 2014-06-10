@@ -30,18 +30,20 @@ insert.into(<filename>, <matcher>, <insert>);
 ```javascript
 {
   code: '',
-  obj: {
-    key: '',
-    value: ''
-    type: 'literal|variable' //variable is default
-  },
-  func: {
-    param: '',
-    type: 'literal|variable' //variable is default
-  },
-  arr: {
-    param: '',
-    type: 'literal|variable' //variable is default
+  param: {
+    obj: {
+      key: '',
+      value: ''
+      type: 'literal|variable' //variable is default
+    },
+    func: {
+      param: '',
+      type: 'literal|variable' //variable is default
+    },
+    arr: {
+      param: '',
+      type: 'literal|variable' //variable is default
+    }
   }
 }
 ```
