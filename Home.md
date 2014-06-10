@@ -13,9 +13,14 @@ insert.into(<filename>, <matcher>, <insert>);
   obj: '',
   func: '',
   nested: {
-    func: '',
-    nested: {
-      arr: true
+    before: {
+      obj: '',
+      func: '',
+      ret: true
+    },
+    after: {
+      obj: '',
+      func: '',
     }
   }
 }
@@ -25,9 +30,18 @@ insert.into(<filename>, <matcher>, <insert>);
 ```javascript
 {
   code: '',
-  key: '',
-  value: '',
-  param: '',
-  type: 'literal|variable' //variable is default
+  obj: {
+    key: '',
+    value: ''
+    type: 'literal|variable' //variable is default
+  },
+  func: {
+    param: '',
+    type: 'literal|variable' //variable is default
+  },
+  arr: {
+    param: '',
+    type: 'literal|variable' //variable is default
+  }
 }
 ```
