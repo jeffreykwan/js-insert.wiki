@@ -3,13 +3,18 @@
 * Add code to the body of a function
 * Add key/value to an object
 
-# v2.0 API Design
-## Loading
-First load the file that we want to insert code into
+# v2.0 API Design (WIP)
+## Usage
+
 ```javascript
-var inserter = require('js-insert'),
-    fileBlob = inserter.into('filename');
+var insert = require('js-insert');
+insert
+  .code('code')
+  .at('selector')
+  .into('filename')
 ```
+
+### 
 
 ## Selectors
 Now we have to identify where we want to insert code
